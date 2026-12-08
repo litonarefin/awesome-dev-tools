@@ -132,6 +132,7 @@ A curated directory of **346+ free, browser-based tools** from [toolz.dev](https
 - [Cline](https://github.com/cline/cline) - AI-powered code assistant.
 - [Cody (Sourcegraph)](https://sourcegraph.com/cody) - AI coding assistant with codebase context.
 - [Cursor](https://www.cursor.so/) - AI-powered code editor with native GPT integration.
+- [Emisar](https://emisar.dev/) - Give AI assistants scoped access to infrastructure tools with human approvals, self-hosted runners, and an audit log. The free plan supports one user and up to three runners.
 - [GitHub Copilot](https://github.com/features/copilot) - AI pair programmer powered by OpenAI.
 - [Kodus](https://kodus.io/) - Open-source AI code-review tool.
 - [OpenCode](https://opencode.ai/) - AI coding agent built for the terminal.
