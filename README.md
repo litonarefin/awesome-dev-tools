@@ -375,6 +375,7 @@ A curated directory of **346+ free, browser-based tools** from [toolz.dev](https
 - [Google Docs](https://docs.google.com/) - Free online document editor.
 - [HackMD](https://hackmd.io/) - Collaborative Markdown knowledge base.
 - [HedgeDoc](https://hedgedoc.org/) - Open-source collaborative Markdown editor.
+- [Kunavo ChatGPT Export to Markdown](https://kunavo.com/tools/chatgpt-export-to-markdown) - Convert extracted ChatGPT conversation JSON to Markdown in your browser, with conversation and branch selection.
 - [Logseq](https://logseq.com/) - Privacy-first, open-source knowledge base.
 - [Notion](https://www.notion.so/) - All-in-one workspace for notes, docs, and collaboration.
 - [Obsidian](https://obsidian.md/) - Private and flexible knowledge base with Markdown.
