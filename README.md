@@ -192,6 +192,7 @@ A curated directory of **346+ free, browser-based tools** from [toolz.dev](https
 - [Calculator Campus](https://www.calculatorcampus.com/) - Free calculators with formulas, worked examples, and embeddable widgets.
 - [CalcuNation](https://www.calcunation.com/) - Collection of free online calculators.
 - [Desmos](https://www.desmos.com/calculator) - Advanced graphing calculator in the browser.
+- [Marquorum Commission Calculator](https://marquorum.com/commissions-and-payouts#commission-calculator-title) - Illustrate affiliate commission for one Marquorum subscription by choosing a tier, plan, and number of successful monthly payments.
 - [Numbr](https://numbr.dev/) - A smart calculator that understands words.
 - [Percentage Calculator](https://percentagecalculator.net/) - Quick percentage calculations.
 - [PX to REM Converter](https://nekocalc.com/px-to-rem-converter) - Convert pixels to rem units for responsive design.
