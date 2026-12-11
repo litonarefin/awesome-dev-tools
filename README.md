@@ -357,6 +357,7 @@ A curated directory of **346+ free, browser-based tools** from [toolz.dev](https
 - [Beyond Compare](https://www.scootersoftware.com/) - Compare files, folders, and more.
 - [Diffchecker](https://www.diffchecker.com/) - Online diff tool to compare text, images, PDFs, and more.
 - [JSON Diff](https://www.jsondiff.com/) - Compare two JSON objects and find differences.
+- [Locale Proof](https://github.com/vova12345678910/locale-proof-game-string-check) - Compare two game locale JSON files for missing keys and changed brace or printf placeholders.
 - [Meld](https://meldmerge.org/) - Visual diff and merge tool.
 - [Mergely](https://editor.mergely.com/) - Online diff and merge editor.
 - [Text Compare](https://text-compare.com/) - Find differences between two texts.
