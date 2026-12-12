@@ -4,7 +4,7 @@ A curated directory of **346+ free, browser-based tools** from [toolz.dev](https
 
 **Website:** [toolz.dev](https://toolz.dev)
 
-> 346 tools across 31 categories · last updated 2026-12-08
+> 346 tools across 31 categories · last updated 2026-12-12
 
 ---
 
@@ -391,7 +391,7 @@ A curated directory of **346+ free, browser-based tools** from [toolz.dev](https
 - [Pinterest Downloader](https://toolz.dev/tools/pinterest-video-downloader) - Save a Pinterest video, idea pin or image by pasting the pin link. Returns the original file rather than the resized preview the board shows.
 - [Reddit Video Downloader](https://toolz.dev/tools/reddit-video-downloader) - Save a Reddit video by pasting the post link. Reddit stores sound as a separate track, so the audio is offered alongside the video rather than quietly left out.
 - [Snapchat Video Downloader](https://toolz.dev/tools/snapchat-video-downloader) - Save a public Snapchat Spotlight video or a public story by pasting its link. Private snaps between people are not public and cannot be read by any tool.
-- [TikTok Video Downloader](https://toolz.dev/tools/tiktok-downloader) - Download TikTok videos without watermark. Save videos, music, and cover images from any TikTok link.
+- [TikTok Video Downloader](https://toolz.dev/tools/tiktok-downloader) - Download TikTok videos and photo slideshows without watermark. Save videos, slideshow images, music and covers from any TikTok link.
 - [Twitch Clip Downloader](https://toolz.dev/tools/twitch-clip-downloader) - Save a Twitch clip by pasting its link. Returns the MP4 Twitch serves, at the qualities it holds, so the clip survives the channel that made it.
 - [Vimeo Downloader](https://toolz.dev/tools/vimeo-downloader) - Save a public Vimeo video by pasting its link. Returns the renditions Vimeo serves, largest first, when the uploader has not restricted the video.
 - [X Video Downloader](https://toolz.dev/tools/twitter-video-downloader) - Save a video or GIF from a public post on X by pasting its link. Every rendition X holds is offered, largest first, with nothing added to the picture.
@@ -787,6 +787,8 @@ A curated directory of **346+ free, browser-based tools** from [toolz.dev](https
 - [Google Fonts](https://fonts.google.com/) - Free open-source font library.
 - [Font Squirrel](https://www.fontsquirrel.com/) - Free fonts for commercial use.
 - [Fontsource](https://fontsource.org/) - Self-host open-source fonts in neatly bundled NPM packages.
+
+---
 
 ---
 
