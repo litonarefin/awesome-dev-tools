@@ -228,6 +228,7 @@ A curated directory of **346+ free, browser-based tools** from [toolz.dev](https
 - [Prettier](https://prettier.io/) - Opinionated code formatter.
 - [Replit](https://replit.com/) - Collaborative browser-based IDE for 50+ languages.
 - [SonarQube](https://www.sonarsource.com/products/sonarqube/) - Continuous inspection of code quality.
+- [Stack Credits](https://creditable.vc/startup-credits-by-stack) - Match npm and Python dependencies to startup credit programs without uploading your files.
 - [StackBlitz](https://stackblitz.com/) - Online IDE for full-stack web development in the browser.
 - [Sublime Text](https://www.sublimetext.com/) - Lightweight, fast code editor.
 - [tldr](https://tldr.sh/) - Simplified man pages for command-line tools.
