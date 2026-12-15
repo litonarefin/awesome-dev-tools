@@ -223,6 +223,7 @@ A curated directory of **346+ free, browser-based tools** from [toolz.dev](https
 - [JSFiddle](https://jsfiddle.net/) - Online editor for web snippets with HTML, CSS, and JavaScript.
 - [JSONLint](https://jsonlint.com/) - JSON validator and formatter.
 - [JWT.io](https://jwt.io/) - Decode, verify, and generate JSON Web Tokens.
+- [Moltskin Browser](https://github.com/yushui2022/Moltskin-Browser) - Test web apps in separate Chromium profiles with Playwright or MCP.
 - [Neovim](https://neovim.io/) - Modernized Vim for advanced editing.
 - [Playwright](https://playwright.dev/) - End-to-end testing for modern web apps.
 - [Prettier](https://prettier.io/) - Opinionated code formatter.
