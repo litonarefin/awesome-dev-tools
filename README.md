@@ -179,6 +179,7 @@ A curated directory of **346+ free, browser-based tools** from [toolz.dev](https
 - [Fraction Calculator](https://toolz.dev/tools/fraction-calculator) - Add, subtract, multiply, and divide fractions online - with whole numbers, mixed numbers, and decimals, reduced to lowest terms with step-by-step working
 - [GPA Calculator](https://toolz.dev/tools/gpa-calculator) - Calculate your GPA from letter grades and credit hours on the 4.0 scale, with weighted Honors and AP/IB options and a running cumulative GPA.
 - [Grade Calculator](https://toolz.dev/tools/grade-calculator) - Calculate a weighted course grade from assignment scores, or work out the score you need on the final exam to hit your target grade.
+- [Health Vietnam Clinical Calculators](https://healthvietnam.com/en/tools) - 16 core (41 total) free browser-private clinical and nutrition calculators (WHO Asia-Pacific BMI/TDEE, CKD-EPI 2021 eGFR, FIB-4, HbA1c, SI lab converter) with zero signup.
 - [Loan / EMI Calculator](https://toolz.dev/tools/loan-calculator) - Calculate your monthly loan payment (EMI), total interest, and payoff date, with a full amortization schedule and extra-payment savings.
 - [Pace Calculator](https://toolz.dev/tools/pace-calculator) - Calculate running pace, finish time, or distance from any two values, with speed and per-kilometre or per-mile splits.
 - [Percentage Calculator](https://toolz.dev/tools/percentage-calculator) - Calculate percentages three ways - what is X% of Y, X is what percent of Y, and percentage increase or decrease between two numbers.
