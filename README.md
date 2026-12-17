@@ -428,6 +428,7 @@ A curated directory of **346+ free, browser-based tools** from [toolz.dev](https
 - [Mockaroo](https://www.mockaroo.com/) - Realistic test data generator for SQL, CSV, JSON, and more.
 - [Poet.so](https://poet.so/) - Create beautiful images of tweets.
 - [Random User Generator](https://randomuser.me/) - Free, open-source API for generating random user data.
+- [Rapper Name Generator](https://rappernamegenerator.com/) - Generate rap-stage-name ideas locally, save a browser shortlist, and export TXT without an account.
 - [Ray.so](https://ray.so/) - Create beautiful code snippets for sharing.
 - [readme.so](https://readme.so/) - Simple editor to quickly create README files.
 - [UI Faces](https://uifaces.co/) - Avatars for design mockups.
