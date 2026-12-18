@@ -630,6 +630,7 @@ A curated directory of **346+ free, browser-based tools** from [toolz.dev](https
 
 ## SEO Tools
 
+- [ALink .htaccess Redirect Generator](https://tools.alinkgram.com/htaccess-redirect-generator/) - Draft Apache 2.4 redirect rules with path, query-string and status options; review and test on your server.
 - [Backlink Finder](https://toolz.dev/tools/backlink-finder) - Find sites in your niche that accept guest posts, using the search footprints those pages leave behind. Deduplicated by domain, with the page that matched.
 - [Content Analyzer](https://toolz.dev/tools/content-analyzer) - Audit any page for on-page SEO and readability: title, description, headings, alt text, internal links, Flesch score and keyword frequency, with a score out of 100.
 - [Hreflang Generator](https://toolz.dev/tools/hreflang-tag-generator) - Free hreflang generator for multilingual and multi-region sites - build hreflang tags as HTML link tags, XML sitemap entries, or an HTTP header. Validates codes and x-default. Runs client-side.
