@@ -359,6 +359,7 @@ A curated directory of **346+ free, browser-based tools** from [toolz.dev](https
 - [JSON Diff](https://www.jsondiff.com/) - Compare two JSON objects and find differences.
 - [Meld](https://meldmerge.org/) - Visual diff and merge tool.
 - [Mergely](https://editor.mergely.com/) - Online diff and merge editor.
+- [Qilivo DOCX Compare](https://qilivo.com/en/documents/compare/) - Compare body paragraphs and table rows in two Word documents locally in the browser.
 - [Text Compare](https://text-compare.com/) - Find differences between two texts.
 
 ## Docs & Notes
