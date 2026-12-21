@@ -587,6 +587,7 @@ A curated directory of **346+ free, browser-based tools** from [toolz.dev](https
 
 - [Email QR Code Generator](https://toolz.dev/tools/email-qr-code-generator) - Create an email QR code that opens a pre-filled message when scanned. Set the recipient, subject, body, CC, and BCC, then download SVG or PNG. 100% in your browser.
 - [QR Code Generator](https://toolz.dev/tools/qr-generator) - Create QR codes for URLs, WiFi, vCards, email, and SMS. Download as SVG or PNG, choose error correction, colors, and size - all in your browser
+- [Seller Tool Shed Barcode Generator](https://sellertoolshed.com/barcode-generator/) - Generate Code 128, UPC and EAN barcodes in the browser and export them as SVG or PNG.
 - [SMS QR Code Generator](https://toolz.dev/tools/sms-qr-code-generator) - Create an SMS QR code that opens a pre-filled text message when scanned. Set the phone number and message, then download SVG or PNG. Runs client-side.
 - [vCard QR Code Generator](https://toolz.dev/tools/vcard-qr-code-generator) - Create a vCard QR code that saves your name, phone, email, company, and address to a phone with one scan. A digital business card. Download SVG or PNG, 100% in your browser.
 - [WiFi QR Code Generator](https://toolz.dev/tools/wifi-qr-code-generator) - Create a WiFi QR code guests scan to join your network without typing the password. Supports WPA/WPA2/WPA3, WEP, open, and hidden networks. Download SVG or PNG, 100% in your browser.
