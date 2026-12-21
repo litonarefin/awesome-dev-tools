@@ -253,6 +253,7 @@ A curated directory of **346+ free, browser-based tools** from [toolz.dev](https
 - [Coolors](https://coolors.co/) - The super fast color scheme generator.
 - [Happy Hues](https://www.happyhues.co/) - Color palette inspiration with real-world context.
 - [Paletton](https://paletton.com/) - The color scheme designer.
+- [Photo Tool Shed Color Palette Generator](https://phototoolshed.com/color-palette-generator/) - Extract a set of colors from a reference image in the browser.
 - [Realtime Colors](https://www.realtimecolors.com/) - Visualize your color palette on a real website.
 - [WebAIM Contrast Checker](https://webaim.org/resources/contrastchecker/) - Check color contrast for accessibility.
 
