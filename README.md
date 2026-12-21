@@ -410,6 +410,7 @@ A curated directory of **346+ free, browser-based tools** from [toolz.dev](https
 - [Caesar Cipher Encoder & Decoder](https://toolz.dev/tools/caesar-cipher) - Encode and decode Caesar cipher text with any shift, plus ROT13 and ROT47. Brute-force all 25 shifts to crack an unknown key.
 - [HTML Entity Encoder/Decoder](https://toolz.dev/tools/html-entities) - Encode and decode HTML entities - named (&amp;), decimal (&#38;), and hex (&#x26;) forms, with XSS-safe special-character escaping
 - [Image to Base64 Converter](https://toolz.dev/tools/image-to-base64) - Convert images to Base64 data URIs and decode Base64 back to images.
+- [Text Tool Shed Unicode Converter](https://texttoolshed.com/unicode-converter/) - Inspect characters, HTML entities, UTF-8 bytes and JavaScript escapes.
 - [Unicode Converter](https://toolz.dev/tools/unicode-converter) - Convert text to and from Unicode code points, HTML entities, JavaScript escapes, and CSS escapes. Emoji and astral characters handled correctly.
 - [URL Encoder/Decoder](https://toolz.dev/tools/url-encoder) - Encode and decode URLs, query strings, and form data with encodeURIComponent, encodeURI, or form-urlencoded modes
 - [Base64 Encode](https://www.base64encode.org/) - Encode text or files to Base64.
