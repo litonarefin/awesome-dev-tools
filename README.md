@@ -534,6 +534,7 @@ A curated directory of **346+ free, browser-based tools** from [toolz.dev](https
 - [Drawbly](https://drawbly.com/) - Freehand browser canvas for rough technical diagrams with editable text; free PNG exports include a Drawbly credit.
 - [Excalidraw](https://excalidraw.com/) - Virtual whiteboard for sketching hand-drawn diagrams.
 - [explainshell](https://explainshell.com/) - Write down a command and see the help text for each argument.
+- [Free Graph Paper](https://freegraphpaper.org/) - Generate printable graph paper PDFs with custom grid spacing, paper size and line color.
 - [IT Tools](https://it-tools.tech/) - Collection of handy online tools for developers.
 - [JSON Viewer](https://jsonviewer.io/) - Format and view JSON in the browser.
 - [Linear](https://linear.app/) - Issue tracking built for modern teams.
