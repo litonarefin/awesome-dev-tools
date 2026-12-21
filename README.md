@@ -262,6 +262,7 @@ A curated directory of **346+ free, browser-based tools** from [toolz.dev](https
 - [Audio Extractor](https://toolz.dev/tools/audio-extractor) - Pull the audio track out of a video in your browser, losslessly where the format allows
 - [EPUB to PDF](https://toolz.dev/tools/ebook-converter) - Convert an EPUB ebook into a PDF you can print or read anywhere, or into plain text. Runs in your browser, so the book is never uploaded.
 - [NATO Phonetic Alphabet Translator](https://toolz.dev/tools/nato-phonetic-alphabet) - Translate text into the NATO phonetic alphabet (Alfa, Bravo, Charlie) and decode code words back to letters
+- [Nordic VPN Subscription Link Converter](https://nordic-devs.com/blog/en-subscription-link-converter/) - Inspect VPN links in your browser and export profiles for sing-box, Xray, or Clash Meta.
 - [Number Base Converter](https://toolz.dev/tools/number-base-converter) - Convert integers between binary, octal, decimal, hexadecimal, and any base from 2 to 36 with exact BigInt precision and live bit and byte counts
 - [Number to Words Converter](https://toolz.dev/tools/number-to-words) - Convert numbers to words and words back to numbers in English - with cardinal, ordinal, currency, and decimal support for values from small integers up to decillions.
 - [Roman Numeral Converter](https://toolz.dev/tools/roman-numeral-converter) - Convert numbers to Roman numerals and Roman numerals back to numbers, with instant validation, a symbol breakdown, and full support for the standard 1 to 3999 range.
