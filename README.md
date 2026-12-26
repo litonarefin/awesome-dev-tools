@@ -576,6 +576,7 @@ A curated directory of **346+ free, browser-based tools** from [toolz.dev](https
 - [Mdpresso](https://mdpresso.com/) - Splits PDFs by page range or saves every page as a separate file, entirely in the browser.
 - [PDF.js](https://mozilla.github.io/pdf.js/) - PDF viewer built with HTML5 by Mozilla.
 - [PDF24](https://tools.pdf24.org/) - Free and easy-to-use online PDF tools.
+- [PDFMDTools](https://pdfmdtools.com/markdown-to-pdf) - Export Markdown to PDF with optional page breaks before second-level headings.
 - [Sejda](https://www.sejda.com/) - Online PDF editor with merge, split, and compress.
 - [Smallpdf](https://smallpdf.com/) - All-in-one PDF tools for compression, conversion, and more.
 
