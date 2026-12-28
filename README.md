@@ -508,6 +508,7 @@ A curated directory of **346+ free, browser-based tools** from [toolz.dev](https
 
 ## Minify & Beautify
 
+- [BestJSON](https://bestjson.com/) - Format and validate JSON in the browser while preserving original number tokens.
 - [CSS Minifier & Beautifier](https://toolz.dev/tools/css-minifier) - Minify CSS to cut file size or beautify minified stylesheets for debugging
 - [HTML Minifier & Beautifier](https://toolz.dev/tools/html-minifier) - Minify HTML markup for faster page loads or beautify it for readable, indented source
 - [JSON Minifier](https://toolz.dev/tools/json-minifier) - Minify JSON by removing whitespace, or beautify it with clean indentation, with live size-savings stats and exact parser error messages
