@@ -582,6 +582,7 @@ A curated directory of **346+ free, browser-based tools** from [toolz.dev](https
 ## Prompt Generators
 
 - [SEO Prompt Generator](https://toolz.dev/tools/seo-prompt-generator) - Build a ready-to-paste SEO prompt for ChatGPT, Claude, Gemini or Perplexity from your site, keywords and data. 20 workflows, from keyword research to audits.
+- [UGC Prompt Generator for Product Video Ads](https://aivideoads.app/tools/ugc-prompt-generator) - Turn a product brief into three editable video-ad script drafts in the free browser template mode.
 
 ## QR & Barcodes
 
