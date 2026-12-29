@@ -192,6 +192,7 @@ A curated directory of **346+ free, browser-based tools** from [toolz.dev](https
 - [Calculator Campus](https://www.calculatorcampus.com/) - Free calculators with formulas, worked examples, and embeddable widgets.
 - [CalcuNation](https://www.calcunation.com/) - Collection of free online calculators.
 - [Desmos](https://www.desmos.com/calculator) - Advanced graphing calculator in the browser.
+- [LLM Memory Calculator](https://nocthost.com/tools/llm-memory-calculator) - Estimates VRAM and system RAM for local language models by quantization and context length.
 - [Numbr](https://numbr.dev/) - A smart calculator that understands words.
 - [Percentage Calculator](https://percentagecalculator.net/) - Quick percentage calculations.
 - [PX to REM Converter](https://nekocalc.com/px-to-rem-converter) - Convert pixels to rem units for responsive design.
