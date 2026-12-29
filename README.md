@@ -379,6 +379,7 @@ A curated directory of **346+ free, browser-based tools** from [toolz.dev](https
 - [Notion](https://www.notion.so/) - All-in-one workspace for notes, docs, and collaboration.
 - [Obsidian](https://obsidian.md/) - Private and flexible knowledge base with Markdown.
 - [Overleaf](https://www.overleaf.com/) - Online LaTeX editor for collaborative writing.
+- [Paste to Markdown](https://mdconvert.net/paste-to-markdown) - Convert copied web headings, lists, links, and simple tables to Markdown in the browser.
 - [Simplenote](https://simplenote.com/) - The simplest way to keep notes.
 - [StackEdit](https://stackedit.io/) - In-browser Markdown editor.
 - [Standard Notes](https://standardnotes.com/) - End-to-end encrypted note-taking app.
