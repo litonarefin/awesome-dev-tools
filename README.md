@@ -736,6 +736,7 @@ A curated directory of **346+ free, browser-based tools** from [toolz.dev](https
 - [Terraform](https://www.terraform.io/) - Infrastructure as code tool by HashiCorp.
 - [Vercel](https://vercel.com/) - Frontend cloud for static sites and serverless functions.
 - [WebPageTest](https://www.webpagetest.org/) - Free website speed test from multiple locations.
+- [Zipline](https://zipline.fast/) - Linux runners for GitHub Actions with 12,000 free vCPU-minutes every month.
 
 ## wordpress
 
