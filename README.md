@@ -582,6 +582,7 @@ A curated directory of **346+ free, browser-based tools** from [toolz.dev](https
 ## Prompt Generators
 
 - [SEO Prompt Generator](https://toolz.dev/tools/seo-prompt-generator) - Build a ready-to-paste SEO prompt for ChatGPT, Claude, Gemini or Perplexity from your site, keywords and data. 20 workflows, from keyword research to audits.
+- [TDD for Agents](https://codingwithagents.io/tools/agents/tdd-prompt/) - Turn acceptance criteria and a test command into a test-first prompt for a coding agent.
 
 ## QR & Barcodes
 
